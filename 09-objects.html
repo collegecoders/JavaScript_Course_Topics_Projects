@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Objects</title>
+  </head>
+  <body>
+    <script>
+      const food = {
+        name: "biriyani",
+        price: 250,
+      };
+      //prints all properties
+      console.log(food);
+      //prints or access any specific value
+      console.log(food.price);
+
+      // changes any property values
+      food.name = "veg biriyani";
+      console.log(food);
+
+      //Add new property with value
+      food.newProperty = "newValue";
+      console.log(food);
+
+      //Delete any Property with value from
+      delete food.newProperty;
+      console.log(food);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Objects in Detail</title>
+  </head>
+  <body>
+    <script>
+      /*
+      const product = {
+        name: "shirt",
+        price: 500,
+        "delivary-time": "20min",
+      };
+      console.log(product);
+      console.log(product.name);
+      console.log(product.color);
+
+      console.log(product["name"]);
+
+      product["name"] = "black shirt";
+      console.log(product);
+
+      console.log(product["delivary-time"]);
+      */
+
+      const product = {
+        name: "shirt",
+        price: 500,
+        rating: {
+          stars: 4.5,
+        },
+        fun() {
+          console.log("function inside object");
+        },
+      };
+      console.log(product.rating.stars);
+
+      product.fun();
+
+      console.log(typeof console.log);
+    </script>
+  </body>
+</html>

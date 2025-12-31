@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Simple Todo</title>
+  </head>
+  <body>
+    <p>Todo List</p>
+    <input placeholder="Todo name" class="js-input" />
+    <input type="date" class="js-date" />
+    <button
+      class="js-btn"
+      onclick="
+    addTodo()"
+    >
+      Add
+    </button>
+    <div class="js-todos"></div>
+
+    <script>
+      const todoArray = [
+        {
+          name: "html",
+          dueDate: "2022-12-22",
+        },
+        { name: "css", dueDate: "2022-12-22" },
+      ];
+      displayTodos();
+      function displayTodos() {
+        let todoElements = "";
+
+        for (let i = 0; i < todoArray.length; i++) {
+          const itemObject = todoArray[i];
+
+          //const name = itemObject.name;
+          //const dueDate = itemObject.dueDate;
+
+          const { name, dueDate } = itemObject;
+
+          const html = `<p>
+                          ${name} ${dueDate}
+                          <button onclick= "
+                            todoArray.splice(${i},1);
+                            displayTodos();
+                          ">Delete</button>
+                        </p>`;
+
+          todoElements = todoElements + html;
+        }
+        console.log(todoElements);
+
+        document.querySelector(".js-todos").innerHTML = todoElements;
+      }
+
+      function addTodo() {
+        const inputElement = document.querySelector(".js-input");
+        const dateElement = document.querySelector(".js-date");
+
+        const inputValue = inputElement.value;
+        const dateValue = dateElement.value;
+
+        todoArray.push({ name: inputValue, dueDate: dateValue });
+
+        console.log(todoArray);
+
+        displayTodos();
+
+        inputElement.value = "";
+      }
+    </script>
+  </body>
+</html>

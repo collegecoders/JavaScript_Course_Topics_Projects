@@ -1,0 +1,17 @@
+🔸 Real-life Example:
+=====================
+
+ Two friends: Rahul and Ravi
+ Rahul promises to bring movie tickets for Ravi
+
+🔹 Promise States:
+==================
+
+ Pending – Rahul says: “I’ll bring the tickets.” 
+ 👉 He didn’t bring them yet. Still waiting.
+
+ Resolved – Rahul brings the tickets. 
+ 👉 Promise is successful.
+
+ Rejected – Rahul says: “Sorry, tickets are not available.” 
+ 👉 Promise failed.

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Simple Todo</title>
+  </head>
+  <body>
+    <p>Todo List</p>
+    <input placeholder="Todo name" class="js-input" />
+    <button
+      class="js-btn"
+      onclick="
+    addTodo()"
+    >
+      Add
+    </button>
+    <div class="js-todos"></div>
+
+    <script>
+      const todoArray = ["html", "css"];
+      displayTodos();
+      function displayTodos() {
+        let todoElements = "";
+
+        for (let i = 0; i < todoArray.length; i++) {
+          const item = todoArray[i];
+          const html = `<p>${item}</p>`;
+
+          todoElements = todoElements + html;
+        }
+        console.log(todoElements);
+
+        document.querySelector(".js-todos").innerHTML = todoElements;
+      }
+
+      function addTodo() {
+        const inputElement = document.querySelector(".js-input");
+
+        const inputValue = inputElement.value;
+
+        todoArray.push(inputValue);
+
+        console.log(todoArray);
+
+        displayTodos();
+
+        inputElement.value = "";
+      }
+    </script>
+  </body>
+</html>

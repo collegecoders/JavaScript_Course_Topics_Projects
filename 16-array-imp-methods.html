@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>ARRAY IMPORTANT METHODS</title>
+  </head>
+  <body>
+    <h1>ARRAY IMPORTANT METHODS</h1>
+    <script>
+      //const myArray = [1, 2, 3, 4, 5];
+      /*
+      for (let i = 0; i < myArray.length; i++) {
+        console.log(myArray[i]);
+      }
+        */
+      /*
+      myArray.forEach(function iterate(i, index) {
+        console.log(index + ":" + i);
+      });
+      */
+      /*
+      const myArray = [1, 2, 3, 4, 5];
+      const multiple = [];
+
+      myArray.forEach(function (item) {
+        multiple.push(item * 10);
+      });
+
+      console.log(multiple);
+      */
+      /*
+      const myArray = [1, 2, 3, 4, 5];
+
+      const multiple = myArray.map(function (item) {
+        return item * 10;
+      });
+
+      console.log(multiple);
+      */
+      /*
+      const myArray = [1, 2, 3, 4, 5];
+
+      const even = myArray.filter(function (item) {
+        return item % 2 === 0;
+      });
+
+      console.log(even);
+      */
+
+      const myArray = [1, 2, 3, 4, 5];
+
+      let total = 0;
+
+      for (let i = 0; i < myArray.length; i++) {
+        total = total + myArray[i];
+      }
+
+      console.log(total);
+
+      const myArray2 = [1, 2, 3, 4, 5];
+
+      const total2 = myArray2.reduce(function (sum, num) {
+        return sum + num;
+      }, 0);
+
+      console.log(total2);
+    </script>
+  </body>
+</html>
